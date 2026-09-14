@@ -20,5 +20,4 @@ Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, tRPC, Tailwind, Docker,
 
 - [mirchez.com](https://mirchez.com)
 - [LinkedIn](https://linkedin.com/in/mirchez)
-- [X](https://x.com/mirchezz)
 - [Portfolio](https://miguel-miranda-portfolio.vercel.app)
