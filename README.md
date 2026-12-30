@@ -1,23 +1,54 @@
 ### Hi, I'm Miguel
 
-Software engineer from Paraguay. Currently at [Brightlight Health](https://www.brightlight.health), a Canadian healthcare SaaS, shipping clinical EMR features in production. Co-founded [Talkeo](https://www.talkeo.ai), an AI voice tutor for Spanish and Portuguese speakers learning English.
+AI software engineer. I build the code around LLMs that turns messy input into something a business can use, and I work directly with the people who use it
 
-More at [mirchez.com](https://mirchez.com).
+```mermaid
+flowchart LR
+    A[client] --> B[plan and design] --> C[propose to the team] --> D[build] --> E[show and test with the client]
+    E -- feedback --> A
+```
+
+### What I've built
+
+**Form filling pipeline** (production, private)
+
+```mermaid
+flowchart LR
+    P[PDF form] --> R[code reads the fields]
+    C[client data] --> R
+    R --> L[LLM maps the data]
+    L --> K[code checks every field]
+    K --> H[person reviews]
+    H --> F[filled PDF]
+```
+
+The model never writes the PDF. It only proposes values, the code drops any field it does not know and decides what gets in
+
+**Poli Responde** (private, university) — assistant that answers only from the faculty's official documents and shows where each answer came from
+
+```mermaid
+flowchart LR
+    Q[question] --> S[hybrid search] --> R[rerank] --> A[answer with sources]
+    D[documents] --> C[chunk] --> E[embed] --> P[(Postgres)] --> S
+```
+
+It has its own benchmark, retrieval metrics per config and end to end answers scored by a judge model, so a change is measured before it ships
+
+**[Talkeo](https://github.com/talkeo-ai)** (co-founder, open source) — AI voice tutor for Spanish and Portuguese speakers learning English
+
+```mermaid
+flowchart LR
+    V1[voice] --> STT --> LLM --> TTS --> V2[voice]
+```
+
+Streaming over SSE, any provider behind each step
 
 ### Stack
 
-Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, tRPC, Tailwind, Docker, Vercel, GitHub Actions. AI: LangChain, OpenAI API, Vercel AI SDK, vector databases, RAG, agent pipelines.
+TypeScript, Node.js, React, Next.js, Python, FastAPI, PostgreSQL, MongoDB
 
-### Recent
+### Now
 
-**[Talkeo](https://www.talkeo.ai)** — AI voice tutor. Built the voice pipeline on LiveKit with sub-second turn latency.
+Studying how agents work underneath, where they fail and how to measure it. A new product is coming after that
 
-**[Telos](https://telos-steel.vercel.app)** — AI website builder. Next.js + tRPC + Prisma + OpenAI + Inngest.
-
-**[Sync](https://sync-theta-five.vercel.app)** — Issue and project tracker. Hono.js, Appwrite, tRPC.
-
-### Connect
-
-- [mirchez.com](https://mirchez.com)
-- [LinkedIn](https://linkedin.com/in/mirchez)
-- [Portfolio](https://miguel-miranda-portfolio.vercel.app)
+[mirchez.com](https://mirchez.com) · [LinkedIn](https://linkedin.com/in/mirchez)
