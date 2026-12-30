@@ -1,6 +1,6 @@
 ### Hi, I'm Miguel
 
-AI software engineer. I build the code around LLMs that turns messy input into something a business can use, and I work directly with the people who use it
+AI software engineer, I build the code around LLMs that turns messy input into something a business can use and I work directly with the people who use it
 
 ```mermaid
 flowchart LR
@@ -12,7 +12,7 @@ flowchart LR
 
 ### What I've built
 
-**Form filling pipeline** (production, private)
+**Form filling pipeline** in production, private repo
 
 ```mermaid
 flowchart LR
@@ -26,9 +26,9 @@ flowchart LR
     classDef pad fill:none,stroke:none,color:transparent
 ```
 
-The model never writes the PDF. It only proposes values, the code drops any field it does not know and decides what gets in
+The model never writes the PDF, it only proposes values and the code drops any field it does not know and decides what gets in
 
-**Poli Responde** (private, university) — assistant that answers only from the faculty's official documents and shows where each answer came from
+**Poli Responde** is an assistant for my university that answers only from the faculty's official documents and shows where each answer came from, private repo
 
 ```mermaid
 flowchart LR
@@ -38,9 +38,9 @@ flowchart LR
     classDef pad fill:none,stroke:none,color:transparent
 ```
 
-It has its own benchmark, retrieval metrics per config and end to end answers scored by a judge model, so a change is measured before it ships
+It has its own benchmark with retrieval metrics per config and end to end answers scored by a judge model so a change is measured before it ships
 
-**[Talkeo](https://github.com/talkeo-ai)** (co-founder, open source) — AI voice tutor for Spanish and Portuguese speakers learning English
+**[Talkeo](https://github.com/talkeo-ai)** is an open source AI voice tutor for Spanish and Portuguese speakers learning English, I'm co-founder
 
 ```mermaid
 flowchart LR
@@ -49,7 +49,7 @@ flowchart LR
     classDef pad fill:none,stroke:none,color:transparent
 ```
 
-Streaming over SSE, any provider behind each step
+Streaming over SSE with any provider behind each step
 
 ### Stack
 
@@ -57,6 +57,6 @@ TypeScript, Node.js, React, Next.js, Python, FastAPI, PostgreSQL, MongoDB
 
 ### Now
 
-Studying how agents work underneath, where they fail and how to measure it. A new product is coming after that
+Studying how agents work underneath, where they fail and how to measure it, a new product is coming after that
 
 [mirchez.com](https://mirchez.com) · [LinkedIn](https://linkedin.com/in/mirchez)
