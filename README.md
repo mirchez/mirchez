@@ -6,6 +6,8 @@ AI software engineer. I build the code around LLMs that turns messy input into s
 flowchart LR
     A[client] --> B[plan and design] --> C[propose to the team] --> D[build] --> E[show and test with the client]
     E -- feedback --> A
+    E ~~~ pad[xxxxxxxxxxxxxxxx]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 ### What I've built
@@ -20,6 +22,8 @@ flowchart LR
     L --> K[code checks every field]
     K --> H[person reviews]
     H --> F[filled PDF]
+    F ~~~ pad[xxxxxxxxxxxxxxxx]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 The model never writes the PDF. It only proposes values, the code drops any field it does not know and decides what gets in
@@ -30,6 +34,8 @@ The model never writes the PDF. It only proposes values, the code drops any fiel
 flowchart LR
     Q[question] --> S[hybrid search] --> R[rerank] --> A[answer with sources]
     D[documents] --> C[chunk] --> E[embed] --> P[(Postgres)] --> S
+    A ~~~ pad[xxxxxxxxxxxxxxxx]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 It has its own benchmark, retrieval metrics per config and end to end answers scored by a judge model, so a change is measured before it ships
@@ -39,6 +45,8 @@ It has its own benchmark, retrieval metrics per config and end to end answers sc
 ```mermaid
 flowchart LR
     V1[voice] --> STT --> LLM --> TTS --> V2[voice]
+    V2 ~~~ pad[xxxxxxxxxxxxxxxx]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 Streaming over SSE, any provider behind each step
