@@ -53,7 +53,7 @@ Streaming over SSE with any provider behind each step
 
 ### Stack
 
-TypeScript, Node.js, React, Next.js, Python, FastAPI, PostgreSQL, MongoDB
+Python, FastAPI TypeScript, Node.js, React, Next.js, PostgreSQL, MongoDB, AWS, Docker
 
 ### Now
 
